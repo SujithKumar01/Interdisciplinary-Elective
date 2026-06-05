@@ -1,0 +1,4 @@
+Model Version,Accuracy (%),Latency (ms/image),Model Size (MB),Parameters,Energy Consumption (Wh),CO2 Estimate (g),Size Reduction (%)
+Original MobileNetV2,85.79,0.1483,9.3266,2270794,0.7001,0.28,0.0
+Dynamic Range TFLite,86.7,3.633,2.4002,2270794,0.4541,0.1817,74.2646
+Float16 TFLite,86.8,1.8203,4.2784,2270794,0.2275,0.091,54.1266
